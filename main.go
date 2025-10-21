@@ -5,7 +5,7 @@ import (
 )
 
 func main() {
-	directory := "/Users/boogy/Desktop/logtest/"
+	directory := "/home/eli/logtest/"
 	err := FolderWipe(directory)
 	if err != nil {
 		fmt.Print("invalid folder", err)
